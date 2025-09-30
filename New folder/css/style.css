@@ -1,0 +1,82 @@
+/* 🎨 الألوان العامة */
+:root {
+  --bs-primary: #450279;          /* اللون الأساسي */
+  --bs-primary-rgb: 69, 2, 121;
+  --main-color: #450279;
+  --main-color-light: #6a0dad;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Tahoma", Arial, sans-serif;
+  direction: rtl;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 🔹 Navbar */
+.navbar-custom {
+  background-color: var(--main-color) !important;
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: #fff !important;
+}
+.navbar-custom .nav-link.active,
+.navbar-custom .nav-link:hover {
+  color: #ffd700 !important;
+  font-weight: bold;
+}
+
+/* 🔹 Hero Section */
+.hero {
+  background: url("https://via.placeholder.com/1600x500/eee/333?text=خلفية+جلابيات") no-repeat center center/cover;
+  min-height: 80vh;
+  color: white;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* 🔹 Buttons */
+.btn-primary {
+  background-color: var(--main-color);
+  border: none;
+}
+.btn-primary:hover {
+  background-color: var(--main-color-light);
+}
+
+/* 🔹 Titles */
+.text-primary {
+  color: var(--main-color) !important;
+}
+
+/* 🔹 Cards */
+.card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* 🔹 Footer */
+.site-footer {
+  background: var(--main-color);
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+  border-top: 3px solid #6a0dad;
+}

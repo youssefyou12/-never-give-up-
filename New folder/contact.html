@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اتصل بنا</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+<!-- 🔹 النافبار -->
+  <nav class="navbar navbar-expand-lg navbar-custom shadow-sm fixed-top">
+    <div class="container d-flex justify-content-between">
+      <!-- كلمة الباز -->
+      <a class="navbar-brand fw-bold" href="index.html">الباز</a>
+      <!-- زرار الموبايل -->
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- اللينكات -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link  fw-semibold" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link active fw-semibold" href="contact.html">اتصل بنا</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<br>
+<section class="container my-5">
+  <h2>راسلنا</h2>
+  <form>
+    <div class="mb-3">
+      <label for="name" class="form-label">الاسم</label>
+      <input type="text" class="form-control" id="name" required>
+    </div>
+    <div class="mb-3">
+      <label for="email" class="form-label">البريد الإلكتروني</label>
+      <input type="email" class="form-control" id="email" required>
+    </div>
+    <div class="mb-3">
+      <label for="message" class="form-label">رسالتك</label>
+      <textarea id="message" class="form-control" rows="5" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-dark">إرسال</button>
+  </form>
+</section>
+
+  <!-- 🔹 الفوتر -->
+  <footer class="bg-white text-center py-3 mt-5 border-top">
+    <p class="mb-0 text-secondary">© 2025 الباز - جميع الحقوق محفوظة</p>
+  </footer>
+
+</body>
+</html>
